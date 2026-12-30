@@ -1,0 +1,6 @@
+{
+  "name": "Koordine — Proje ve Koordinasyon Takibi",
+  "description": "Genel Koordinatörlük için birim proje koordinatörleri ve proje sorumluları hiyerarşisiyle iyileştirme, geliştirme ve proje takibi, tanıtım video arşivi, toplantı katılım tutanakları ve sonuç raporları yönetimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
